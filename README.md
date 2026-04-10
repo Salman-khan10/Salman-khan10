@@ -1,4 +1,7 @@
-## Hi there 👋
+# 🚀Welcome to my profile🚀 
+## I am currently learning DevOps. 
+## A passionate DevOps learner.
+## I am good in Computer Networking and Linux.
 
 <!--
 **Salman-khan10/Salman-khan10** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
